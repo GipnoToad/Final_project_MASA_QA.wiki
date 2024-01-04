@@ -1,8 +1,8 @@
 # Demo website Atid Store, MASA QA course
 
-* [Main requirments and modules is presented in a mind map](https://github.com/GipnoToad/Final_project_MASA_QA/wiki/MindMaps#main-requirments-and-modules)
+* [Main requirments and modules are presented in a mind map](https://github.com/GipnoToad/Final_project_MASA_QA/wiki/MindMaps#main-requirments-and-modules)
 
-* [All fucntions, modules and E2E path is presented in a mind map](https://github.com/GipnoToad/Final_project_MASA_QA/wiki/MindMaps#all-fucntions-and-modules-and-e2e-path)
+* [All fucntions, modules and E2E path are presented in a mind map](https://github.com/GipnoToad/Final_project_MASA_QA/wiki/MindMaps#all-fucntions-and-modules-and-e2e-path)
 
 * The most important types of tests required for product testing:
 1. Functional testing of system and modules
