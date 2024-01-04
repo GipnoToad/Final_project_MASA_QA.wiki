@@ -47,7 +47,7 @@
 
 * [Test-case examples](https://github.com/GipnoToad/Final_project_MASA_QA/wiki/Test%E2%80%90case-examples)
 
-* Bug report examples
+* [Bug report examples](https://github.com/GipnoToad/Final_project_MASA_QA/wiki/Bug-report-examples)
 
 * Tests for automation:
 
