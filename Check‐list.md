@@ -12,7 +12,7 @@ I. Functional:
 1. Test functionality of promotion banners
 
 > > Footer:
-1. Check correct reddirection of all links on homepage
+1. Check correct reddirection links
 
 > Store page:
 1. Check correct display of products with images, names, prices, currency, ratings, categories, discounts, discount image
