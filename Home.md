@@ -45,6 +45,10 @@
 
 * [Full check-list](https://github.com/GipnoToad/Final_project_MASA_QA/wiki/Check%E2%80%90list)
 
+* [Test-case examples](https://github.com/GipnoToad/Final_project_MASA_QA/wiki/Test%E2%80%90case-examples)
+
+* Bug report examples
+
 * Tests for automation:
 
 1. Navigation buttons - scripts can interract with navigation buttons
@@ -63,9 +67,5 @@
 1. Integration with email services for order confirmation, shipping notifications, and other customer communications
 1. Login functionality
 1. Sign up functionality
-
-* [Test-case examples](https://github.com/GipnoToad/Final_project_MASA_QA/wiki/Test%E2%80%90case-examples)
-
-* Bug report examples: 
 
 
