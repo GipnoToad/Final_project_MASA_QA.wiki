@@ -1,11 +1,8 @@
 # Demo website Atid Store, MASA QA course
 
-* Main requirments and modules is presented in a mind map:
+* [Main requirments and modules is presented in a mind map](https://github.com/GipnoToad/Final_project_MASA_QA/wiki/MindMaps#main-requirments-and-modules)
 
-> [main-requirments-and-modules](https://github.com/GipnoToad/Final_project_MASA_QA/wiki/MindMaps#main-requirments-and-modules)
-* All fucntions, modules and E2E path is presented in a mind map.
-
-> [all-fucntions-and-modules-and-e2e-path](https://github.com/GipnoToad/Final_project_MASA_QA/wiki/MindMaps#all-fucntions-and-modules-and-e2e-path)
+* [All fucntions, modules and E2E path is presented in a mind map](https://github.com/GipnoToad/Final_project_MASA_QA/wiki/MindMaps#all-fucntions-and-modules-and-e2e-path)
 
 * The most important types of tests required for product testing:
 1. Functional testing of system and modules
@@ -46,9 +43,7 @@
 
 > Importance: Tests the overall user-friendliness and accessibility of the website, including navigation clarity and accommodation for users with disabilities. Enhances inclusivity and user satisfaction.
 
-* Full check-list:
-
-> [Check-list](https://github.com/GipnoToad/Final_project_MASA_QA/wiki/Check%E2%80%90list)
+* [Full check-list](https://github.com/GipnoToad/Final_project_MASA_QA/wiki/Check%E2%80%90list)
 
 * Tests for automation:
 
@@ -69,11 +64,8 @@
 1. Login functionality
 1. Sign up functionality
 
-* Test case examples: 
-
-> 
+* [Test-case examples](https://github.com/GipnoToad/Final_project_MASA_QA/wiki/Test%E2%80%90case-examples)
 
 * Bug report examples: 
 
-> 
 
