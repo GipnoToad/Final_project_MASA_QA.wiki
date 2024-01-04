@@ -1,5 +1,5 @@
 # Demo website Atid Store, MASA QA course
 
-* The decomposition of the main functions and modules is presented in a mind map:
+* Decomposition of the main requirments and modules is presented in a mind map:
 
-* The decomposition of the all fucntions and modules is presented in a mind map:
+* Decomposition of the all fucntions and modules and E2E path is presented in a mind map:
